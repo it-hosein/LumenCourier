@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d174e722bf465770aa9822afea019a20, type: 3}
+  m_Name: Frost
+  m_EditorClassIdentifier: 
+  sceneName: Frost
+  displayName: Frost Archive
+  description: Glide across the low-gravity ice archive.
+  terrainNote: Glacier vaults  /  lower gravity
+  sky: {fileID: 21300000, guid: 776194e9c58a54f7a8ab658c84b2159b, type: 3}
+  distantSkyline: {fileID: 21300000, guid: a817e36f7d355be8b3a087df1633094d, type: 3}
+  nearSkyline: {fileID: 21300000, guid: 1a8b162437945d35866bca5a1b5daf7d, type: 3}
+  track: {fileID: 21300000, guid: d9696a464998598d891384ccebfe7022, type: 3}
+  accent: {r: 0.7254902, g: 0.8, b: 1.0, a: 1}
+  startingSpeed: 6.7
+  gravity: 17.5
+  acceleration: 0.13
